@@ -19,6 +19,6 @@ Most of my work is about people and process: understanding the root cause of a p
 
 **Tools:** Zendesk · Slack · Microsoft Teams · Outlook · WordPress / WooCommerce · Discord
 
-**Elsewhere:** [Portfolio](https://azkoul.github.io) · [LinkedIn](https://linkedin.com/in/hesham-azkoul) · heshamazkoul@gmail.com
+**Elsewhere:** [Portfolio](https://azkoul.github.io) · [LinkedIn](https://linkedin.com/in/hesham-azkoul) · heshamazkoul [at] gmail [dot] com
 
 > Open to roles in customer service, operations, team leadership, and technical support.
